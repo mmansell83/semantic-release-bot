@@ -5,7 +5,7 @@ ENV SEM_REL_VER="26.0.2"
 # renovate: datasource=npm depName=conventional-changelog-conventionalcommits
 ENV CCCC_VER="9.3.1"
 # renovate: datasource=npm depName=@semantic-release/gitlab
-ENV SEM_REL_GITLAB_VER="13.3.5"
+ENV SEM_REL_GITLAB_VER="14.0.0"
 
 RUN apk update && apk upgrade && \
     apk add git && \
